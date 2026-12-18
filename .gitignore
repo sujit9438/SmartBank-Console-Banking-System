@@ -1,0 +1,12 @@
+# Java compiled files
+*.class
+bin/
+
+# Mac system files
+.DS_Store
+
+# Eclipse workspace metadata
+.metadata/
+
+# Sensitive configuration
+.env
